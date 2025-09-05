@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449432443938",
+    "project_id": "reddit-clone-701df",
+    "storage_bucket": "reddit-clone-701df.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449432443938:android:95b23d44c6364ff482be7b",
+        "android_client_info": {
+          "package_name": "com.example.redditapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOlr8Q97UPTgy0RBkyHukLDuxDzUF3l4I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
