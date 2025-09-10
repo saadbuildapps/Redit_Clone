@@ -26,7 +26,7 @@ class _AddModsScreenState extends ConsumerState<AddModsScreen> {
     });
   }
 
-  void removeUid(String uid) {
+void removeUid(String uid) {
     setState(() {
       uids.remove(uid);
     });
